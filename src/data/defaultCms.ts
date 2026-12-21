@@ -7,8 +7,8 @@ import type {
 } from '../types/cms';
 
 export const defaultSiteCms: SiteCmsData = {
-  templateVersion: 'dls-v3',
-  updatedAt: '2026-12-21T18:50:00.000Z',
+  templateVersion: 'dls-v4',
+  updatedAt: '2026-12-21T22:33:00.000Z',
   theme: {
     primaryColor: '#D4C5A8',
     primaryDarkColor: '#C2B08E',
@@ -225,8 +225,8 @@ export const defaultSiteCms: SiteCmsData = {
         es: 'Calcular Estimado',
       },
       ctaCall: {
-        en: 'Call (863) 241-9707',
-        es: 'Llamar (863) 241-9707',
+        en: 'Call',
+        es: 'Llamar',
       },
       serviceAreaPrefix: {
         en: 'Serving Lake Wales & Polk County, FL',

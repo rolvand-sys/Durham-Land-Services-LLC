@@ -154,8 +154,13 @@ export function HeroSection({ selectedServiceId }: HeroSectionProps) {
                 >
                   <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span>
-                    {heroCopy.ctaCall[language]}{' '}
-                    <span className="font-mono tabular-nums">{biz.phone}</span>
+                    {heroCopy.ctaCall[language]}
+                    {!heroCopy.ctaCall[language].includes(biz.phone) && (
+                      <>
+                        {' '}
+                        <span className="font-mono tabular-nums">{biz.phone}</span>
+                      </>
+                    )}
                   </span>
                 </a>
               ) : (
